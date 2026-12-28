@@ -64,3 +64,9 @@ Not built: raw `Database.query`/`QueryBuilder` writes bypass auditing
 entirely (only ORM writes are tracked, by design); there's no retention or
 rotation policy, so `audit_logs` grows unbounded (indexed on `table_name`
 and `created_at` to keep admin queries fast, but nothing prunes old rows).
+
+## License
+
+The original code in this repository is licensed under the [Mozilla Public License 2.0](LICENSE).
+
+Obelisk Framework is a product by [LYROS LLC](https://lyros.ch).
